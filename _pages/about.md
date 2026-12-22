@@ -23,6 +23,7 @@ My research focuses on **recursive self-improvement (RSI)**, **efficiency** and 
 
 # 🔥 News
 
+- *2026.12*: &nbsp;🎬 [PixVerse-Omni](https://arxiv.org/abs/2612.25958) technical report is out: reliable omni-modal video generation.
 - *2026.11*: &nbsp;📊 We released [RSI-Infra Bench](https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/): eight real training workloads, ten hours each, scored by a frozen judge. See the [leaderboard](https://ai4ai-for-anything.github.io/blog/rsi-infra-bench/leaderboard/)!
 - *2026.11*: &nbsp;🚀 [G-STAR](https://arxiv.org/abs/2611.13004) is out, with code and models: autoregressive image generation at 32× and effective 64× compression.
 - *2026.10*: &nbsp;🔓 [ResearchBoost-Agent](https://github.com/DAGroup-PKU/ResearchBoost-Agent) is open source: an agent that profiles, optimizes and validates AI training code.
@@ -72,6 +73,20 @@ How much faster can a coding agent make real AI training code? Eight real traini
 # 📝 Publications
 
 *\* indicates equal contribution. Full list on [Google Scholar](https://scholar.google.com/citations?user=sj1ayl8AAAAJ).*
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Technical Report</div><img src='images/pixverse-omni.jpg' alt="PixVerse-Omni" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation](https://arxiv.org/abs/2612.25958)
+
+Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi Chi, Xinyue Deng, Yuanshu Hu, <strong style="color:#00369f;">Henry Huang</strong>, Yuchen Jia, Zeyu Jiang, Power Law, Nan Li, Wenxi Li, Xiaoyu Li, Jack Lin, Chengyu Liu, Ethan Liu, Jingyi Liu, Xiaoran Liu, Yiran Liu, Yuanxi Luo, Jensen Ma, Zhixia Pan, Zimo Qu, Yuchen Ren, Limpid Si, Jasper Tian, Ruoxi Tian, Chenyu Wang, Xuanchen Wang, Yiran Wang, Chenxi Xu, Zimo Xu, Yiran Ye, Kevin Zhang, Ryan Zhang, Zixuan Zhang, Jingran Zhou, Snow Yuri, Daquan Zhou, Changhu Wang
+
+*PixVerse-Omni Technical Report, arXiv:2612.25958, 2026*
+
+<a href="https://arxiv.org/abs/2612.25958"><button class="button-4" role="button">Paper</button></a> <a href="https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/"><button class="button-4" role="button">Blog</button></a> <a href="https://app.pixverse.ai/"><button class="button-4" role="button">Project Page</button></a>
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/gstar.jpg' alt="G-STAR" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -128,6 +143,14 @@ Jinhui Wei\*, **Ye Huang\***, Yuhui Zhou, Jiazhi Jiang, Jiangsu Du, Yutong Lu
 
 </div>
 </div>
+
+<span class='anchor' id='-internships'></span>
+
+# 💼 Internships
+
+<table class="honors">
+<tr><td class="when" style="padding-right: 1.2em;">2026.03 – Present</td><td><strong>Foundation Model Research Intern</strong>, <a href="https://app.pixverse.ai/">PixVerse</a></td></tr>
+</table>
 
 <span class='anchor' id='-honors-and-awards'></span>
 

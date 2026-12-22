@@ -37,6 +37,25 @@ My research focuses on **recursive self-improvement (RSI)**, **efficiency** and 
 - *2024.05*: &nbsp;🏆 Our team won the **Champion** at ISC'24 Student Cluster Competition! ([news](https://www.sysu.edu.cn/news/info/2161/1202251.htm))
 
 
+<span class='anchor' id='-internships'></span>
+
+# 💼 Internships
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">2026.03 – Present</div><img src='images/pixverse-logo.jpg' alt="PixVerse" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[PixVerse](https://pixverse.ai/)
+
+*Foundation Model Research Intern*
+
+Leading the training of the refiner and contributing to pretraining and distillation on **PixVerse V7 ([PixVerse-Omni](https://arxiv.org/abs/2612.25958))**, an omni-modal video foundation model supporting native 90-second 2K video generation.
+
+<a href="https://pixverse.ai/en/model/pixverse-v7"><button class="button-4" role="button">PixVerse V7</button></a> <a href="https://arxiv.org/abs/2612.25958"><button class="button-4" role="button">Technical Report</button></a> <a href="https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"><button class="button-4" role="button">Blog</button></a>
+
+</div>
+</div>
+
+
 <span class='anchor' id='-projects'></span>
 
 # 🛠 Projects
@@ -83,7 +102,7 @@ Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen, Xiran Chen, Yinuo Chen, Jingyi 
 
 *PixVerse-Omni Technical Report, arXiv:2612.25958, 2026*
 
-<a href="https://arxiv.org/abs/2612.25958"><button class="button-4" role="button">Paper</button></a> <a href="https://pixverse.ai/en/blog/pixverse-omni-beyond-trial-and-error-a-paradigm-shift-toward-reliable-omni-modal-video-generation/"><button class="button-4" role="button">Blog</button></a> <a href="https://app.pixverse.ai/"><button class="button-4" role="button">Project Page</button></a>
+<a href="https://arxiv.org/abs/2612.25958"><button class="button-4" role="button">Paper</button></a> <a href="https://pixverse.ai/en/blog/inside-pixverse-v7-architecture-ai-video-generation"><button class="button-4" role="button">Blog</button></a> <a href="https://pixverse.ai/en/model/pixverse-v7"><button class="button-4" role="button">Project Page</button></a>
 
 </div>
 </div>
@@ -143,14 +162,6 @@ Jinhui Wei\*, **Ye Huang\***, Yuhui Zhou, Jiazhi Jiang, Jiangsu Du, Yutong Lu
 
 </div>
 </div>
-
-<span class='anchor' id='-internships'></span>
-
-# 💼 Internships
-
-<table class="honors">
-<tr><td class="when" style="padding-right: 1.2em;">2026.03 – Present</td><td><strong>Foundation Model Research Intern</strong>, <a href="https://app.pixverse.ai/">PixVerse</a></td></tr>
-</table>
 
 <span class='anchor' id='-honors-and-awards'></span>
 
